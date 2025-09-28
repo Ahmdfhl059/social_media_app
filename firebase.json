@@ -1,0 +1,25 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "social-app-98336",
+          "appId": "1:128475478373:android:fcc956fb2d26306fba498c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "social-app-98336",
+          "configurations": {
+            "android": "1:128475478373:android:fcc956fb2d26306fba498c",
+            "ios": "1:128475478373:ios:717845a685565ab2ba498c",
+            "macos": "1:128475478373:ios:717845a685565ab2ba498c",
+            "web": "1:128475478373:web:a81e833f5d7c6487ba498c",
+            "windows": "1:128475478373:web:0a6cb2f07777c0fcba498c"
+          }
+        }
+      }
+    }
+  }
+}
